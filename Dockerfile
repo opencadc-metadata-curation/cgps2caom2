@@ -1,4 +1,4 @@
-FROM opencadc/astropy
+FROM opencadc-metadata-curation/astropy
 
 WORKDIR /usr/src/app
 
